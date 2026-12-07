@@ -4,7 +4,7 @@
 
 # BluWizard's Collection of Poiyomi Presets
 
-This VCC Community Repository is a neat collection of Presets made for Poiyomi Toon Shader, a widely popular Shader used in VRChat. You can use these to help further customize your Avatar to make it as good as you want it to be!
+This package is a neat collection of Presets made for Poiyomi Toon Shader, a widely popular Shader used in VRChat. You can use these to help further customize your Avatar to make it as good as you want it to be!
 
 ### Features
 - Various Shading Presets consisting of various styles.
@@ -13,7 +13,7 @@ This VCC Community Repository is a neat collection of Presets made for Poiyomi T
 - and more!
 
 ### Requirements
-- [Poiyomi Toon v9.0.60 or newer](https://poiyomi.com/#downloads)
+- [Poiyomi Toon 10.0.20 or newer](https://poiyomi.com/#downloads)
 
 ### How To Use
 1. [Add my VPM Repository to the Creator Companion.](https://vpm.bluwizard.net/)
