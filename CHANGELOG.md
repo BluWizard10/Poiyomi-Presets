@@ -1,3 +1,6 @@
+# [2.1.1]
+- Turned off LV Specular on all Presets.
+
 # [2.1.0]
 - All presets updated to support Poiyomi 10.0. **REQUIRES POIYOMI TOON 10.0.24 OR NEWER**
 
