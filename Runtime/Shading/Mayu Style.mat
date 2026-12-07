@@ -145,6 +145,10 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _AnisotropyDirectionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _AnisotropyMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -870,8 +874,11 @@ Material:
     - _AnisoUseBaseColor: 0
     - _AnisoUseLightColor: 1
     - _Anisotropy: 0
+    - _AnisotropyDirectionEnabled: 0
+    - _AnisotropyDirectionMapUV: 0
     - _AnisotropyMapChannel: 0
     - _AnisotropyMapUV: 0
+    - _AnisotropyMapVertexColor: 0
     - _Ap_Rim2Light_FeatherOff: 0
     - _Ap_Rim2Light_Power: 0.1
     - _Ap_RimLight_FeatherOff: 0
@@ -1129,13 +1136,21 @@ Material:
     - _ClearcoatExposureOcclusion: 0
     - _ClearcoatFresnelStrength: 0.5
     - _ClothLerp: 0
+    - _ClothMaskGlobalMask: 0
+    - _ClothMaskGlobalMaskBlendType: 2
     - _ClothMetallic: 0
+    - _ClothMetallicGlobalMask: 0
+    - _ClothMetallicGlobalMaskBlendType: 2
     - _ClothMetallicSmoothnessMapInvert: 0
     - _ClothMetallicSmoothnessMapUV: 0
     - _ClothPBRInfo: 0
     - _ClothReflectance: 0.5
+    - _ClothReflectanceGlobalMask: 0
+    - _ClothReflectanceGlobalMaskBlendType: 2
     - _ClothShadingWarning: 0
     - _ClothSmoothness: 0.5
+    - _ClothSmoothnessGlobalMask: 0
+    - _ClothSmoothnessGlobalMaskBlendType: 2
     - _ColorGradingToggle: 0
     - _ColorMask: 15
     - _ColorThemeIndex: 0
@@ -2272,7 +2287,9 @@ Material:
     - _LightingAdditiveType: 1
     - _LightingCap: 3
     - _LightingCapEnabled: 1
+    - _LightingCapLuminance: 0
     - _LightingCastedShadows: 0
+    - _LightingCleanCastedShadows: 0
     - _LightingColorMode: 0
     - _LightingDebugVisualize: 0
     - _LightingDetailShadowMapsUV: 0
@@ -2291,7 +2308,7 @@ Material:
     - _LightingLightVolumesIntensity: 1
     - _LightingLightVolumesNormalBias: 0
     - _LightingLightVolumesShadows: 0
-    - _LightingLightVolumesSpecular: 1
+    - _LightingLightVolumesSpecular: 0
     - _LightingMapMode: 0
     - _LightingMinLightBrightness: 0.005
     - _LightingMirrorVertexLightingEnabled: 1
@@ -3172,7 +3189,14 @@ Material:
     - _ShadowBlur: 0.75
     - _ShadowBorder: 0.5
     - _ShadowBorderMapToggle: 0
+    - _ShadowBorderMaskGlobalMask: 0
+    - _ShadowBorderMaskGlobalMaskBlendType: 2
     - _ShadowBorderMaskLOD: 0
+    - _ShadowBorderMaskMode: 0
+    - _ShadowBorderMaskStrengthA: 0
+    - _ShadowBorderMaskStrengthB: 0
+    - _ShadowBorderMaskStrengthG: 0
+    - _ShadowBorderMaskStrengthR: 1
     - _ShadowBorderMaskUV: 0
     - _ShadowBorderRange: 0
     - _ShadowColorTexAddition: 0
@@ -3188,6 +3212,8 @@ Material:
     - _ShadowReceive: 1
     - _ShadowStrength: 1
     - _ShadowStrengthMaskUV: 0
+    - _SkinDiffuseSoftnessEnabled: 0
+    - _SkinScatteringStability: 0
     - _SkinThicknessMapInvert: 0
     - _SkinThicknessMapUV: 0
     - _SkinThicknessPower: 1
@@ -3839,6 +3865,7 @@ Material:
     - s_end_CameraVisibilityVRC: 0
     - s_end_CenterOutDissolve: 0
     - s_end_ClearCoatTPSMaskGroup: 0
+    - s_end_ClothGlobalMask: 0
     - s_end_ColorAdjustColorGrading: 0
     - s_end_ContinuousAnimation: 0
     - s_end_CubeMapColorAdjust: 0
@@ -4146,6 +4173,7 @@ Material:
     - s_start_CameraVisibilityVRC: 1
     - s_start_CenterOutDissolve: 0
     - s_start_ClearCoatTPSMaskGroup: 0
+    - s_start_ClothGlobalMask: 0
     - s_start_ColorAdjustColorGrading: 0
     - s_start_ContinuousAnimation: 0
     - s_start_CubeMapColorAdjust: 0
@@ -4429,6 +4457,8 @@ Material:
     - ss_end_ALVertexHeight: 0
     - ss_end_Aniso0ToonModeSS: 0
     - ss_end_Aniso1ToonModeSS: 0
+    - ss_end_Antipodean_Rim2_SubSection: 0
+    - ss_end_Antipodean_Rim_SubSection: 0
     - ss_end_AudioLinkRim2ColorOverrideS: 0
     - ss_end_AudioLinkRimColorOverrideS: 0
     - ss_end_AudioLinkVoronoiInnerColorOverride: 0
@@ -4520,6 +4550,8 @@ Material:
     - ss_start_ALVertexHeight: 0
     - ss_start_Aniso0ToonModeSS: 0
     - ss_start_Aniso1ToonModeSS: 0
+    - ss_start_Antipodean_Rim2_SubSection: 0
+    - ss_start_Antipodean_Rim_SubSection: 0
     - ss_start_AudioLinkRim2ColorOverrideS: 0
     - ss_start_AudioLinkRimColorOverrideS: 0
     - ss_start_AudioLinkVoronoiInnerColorOverride: 0
@@ -4632,6 +4664,7 @@ Material:
     - _Aniso0Tint: {r: 1, g: 1, b: 1, a: 1}
     - _Aniso1Tint: {r: 1, g: 1, b: 1, a: 1}
     - _AnisoColorMapPan: {r: 0, g: 0, b: 0, a: 0}
+    - _AnisotropyDirectionMapPan: {r: 0, g: 0, b: 0, a: 0}
     - _AnisotropyMapPan: {r: 0, g: 0, b: 0, a: 0}
     - _Ap_Rim2LightColor: {r: 1, g: 1, b: 1, a: 1}
     - _Ap_RimLightColor: {r: 1, g: 1, b: 1, a: 1}
@@ -5234,3 +5267,4 @@ Material:
     - _VoronoiRandomMinMaxSaturation: {r: 0.8, g: 1, b: 0, a: 1}
     - _VoronoiSpeed: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
