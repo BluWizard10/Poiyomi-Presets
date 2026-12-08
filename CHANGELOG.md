@@ -1,3 +1,6 @@
+# [2.1.2]
+- Added Chromatic Edge Grab Pass preset, requires 11.0.
+
 # [2.1.1]
 - Turned off LV Specular on all Presets.
 

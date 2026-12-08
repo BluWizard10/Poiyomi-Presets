@@ -16,7 +16,6 @@ Material:
   m_InvalidKeywords:
   - MOCHIE_PBR
   - POI_CLEARCOAT
-  - POI_LTCGI
   - VIGNETTE_MASKED
   - _LIGHTINGMODE_REALISTIC
   - _RIM2STYLE_POIYOMI
@@ -48,13 +47,10 @@ Material:
     _ClearCoatStrength_isPreset: true
     _ClearcoatFresnelStrength_isPreset: true
     _ClearcoatFresnel_isPreset: true
+    _GGXAnisotropics_isPreset: true
     _IgnoreCastedShadows_isPreset: true
     _LTCGIEnabled_isPreset: true
     _LTCGI_AnimToggleAnimated: 1
-    _LTCGI_AnimToggle_isPreset: true
-    _LTCGI_DiffuseColor_isPreset: true
-    _LTCGI_SpecularColor_isPreset: true
-    _LTCGI_UsePBR_isPreset: true
     _LightingAdditiveType_isPreset: true
     _LightingMode_isPreset: true
     _LightingShadowColor_isPreset: true
@@ -79,6 +75,7 @@ Material:
     _RefSpecFresnelStrength_isPreset: true
     _RefSpecFresnel_isPreset: true
     _ShadingEnabled_isPreset: true
+    _ShadowStrength_isPreset: true
     _Specular2ndLayer_isPreset: true
     isPreset: true
     presetName: BluWizard's Presets/Special FX/Glasses Lens
@@ -154,7 +151,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ClearCoatFallback:
-        m_Texture: {fileID: 8900000, guid: bf5e2c7345d45d04c92f06da38f58a48, type: 3}
+        m_Texture: {fileID: 8900000, guid: 604fb798df621e24cb26bd3ac91a85d4, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ClearCoatMaps:
@@ -466,7 +463,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MochieReflCube:
-        m_Texture: {fileID: 8900000, guid: bf5e2c7345d45d04c92f06da38f58a48, type: 3}
+        m_Texture: {fileID: 8900000, guid: 604fb798df621e24cb26bd3ac91a85d4, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MultilayerMathBlurMap:
@@ -2210,7 +2207,7 @@ Material:
     - _Is_NormalMapToRim2Light: 1
     - _Is_NormalMapToRimLight: 1
     - _Is_SpecularToHighColor: 0
-    - _LTCGIEnabled: 1
+    - _LTCGIEnabled: 0
     - _LTCGI_AnimToggle: 1
     - _LTCGI_DiffuseColorThemeIndex: 0
     - _LTCGI_DiffuseMultiplier: 1
@@ -2604,7 +2601,7 @@ Material:
     - _MochieMetallicMapsStochastic: 0
     - _MochieMetallicMapsUV: 0
     - _MochieMetallicMasksUV: 0
-    - _MochieMetallicMultiplier: 0.323
+    - _MochieMetallicMultiplier: 0
     - _MochieReflectionMaskInvert: 0
     - _MochieReflectionStrength: 1
     - _MochieReflectionStrengthGlobalMask: 0
@@ -2616,7 +2613,7 @@ Material:
     - _MochieSmoothnessGlobalMask: 0
     - _MochieSmoothnessGlobalMaskBlendType: 2
     - _MochieSpecularMaskInvert: 0
-    - _MochieSpecularStrength: 0.77
+    - _MochieSpecularStrength: 1
     - _MochieSpecularStrength2: 1
     - _MochieSpecularStrengthGlobalMask: 0
     - _MochieSpecularStrengthGlobalMaskBlendType: 2
@@ -3724,7 +3721,7 @@ Material:
     - m_start_GlobalThemeColor2: 0
     - m_start_GlobalThemeColor3: 0
     - m_start_GlobalThemes: 0
-    - m_start_LTCGI: 1
+    - m_start_LTCGI: 0
     - m_start_MainVertexColors: 0
     - m_start_Matcap2: 0
     - m_start_Matcap3: 0
